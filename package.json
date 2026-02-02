@@ -4,13 +4,16 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "dev":"nodemon app.js"
+    "dev": "nodemon app.js"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
     "expres": "^0.0.5",
     "express": "^5.2.1",
+    "mongoose": "^9.1.5",
+    "mongos": "^0.0.0",
+    "mongose": "^0.0.2-security",
     "nodemon": "^3.1.11"
   }
 }

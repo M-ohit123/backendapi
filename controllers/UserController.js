@@ -1,3 +1,5 @@
+const UserModel = require('../models/user')
+
 class UserController{
     static display=async(req,res)=>{
         try{
